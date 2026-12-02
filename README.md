@@ -1,6 +1,6 @@
-
-
-
+<p align="center">
+  <img src=".github/readme-banner.svg" alt="Cyber Snake banner" width="100%">
+</p>
 
 <div align="center">
 
